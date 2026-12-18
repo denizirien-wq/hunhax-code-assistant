@@ -1,19 +1,30 @@
 # HUNHAX CODE ASSISTANT
 
-Token-efficient, project-aware coding skill for ChatGPT and compatible agent/skill runners.
+A private-owner-managed, token-efficient coding skill for ChatGPT and compatible agent/skill runners.
 
 ## Commands
-- `/code` — implement or modify code with the smallest safe patch.
-- `/debug` — diagnose root cause from actual logs and source.
-- `/brainstorm` — compare up to three approaches and recommend one.
-- `/solve` — solve technical problems with concise verification.
-- Modifiers: `/diff`, `/full`, `/test`, `/secure`, `/eli5`, `/explain`.
+- `/code` — implement the smallest safe change.
+- `/debug` — evidence-based root-cause analysis.
+- `/brainstorm` — compare up to three approaches.
+- `/solve` — solve technical problems concisely.
+- `/review` — review correctness, maintainability, and security.
+- `/test` — design and run (when tools permit) focused tests.
+- `/context` — reduce project context to the minimum relevant files.
+- `/refactor` — improve structure without changing behavior.
+- Modifiers: `/diff`, `/full`, `/secure`, `/eli5`, `/explain`.
 
 ## Install
 Copy `skills/hunhax-code-assistant/SKILL.md` into an environment that supports Agent Skills. For ChatGPT Classic, use its instruction/custom-GPT mechanism if direct skill installation is unavailable.
 
-## Principles
-Minimal context, minimal edits, evidence-based debugging, no fabricated test results, security by default, and compatibility with the existing project.
+## Reliability
+- Inspect source and logs before diagnosing.
+- Prefer minimal, reversible patches.
+- Never fabricate execution or test results.
+- Use secure defaults and respect the target environment.
+- Keep context and output compact without omitting critical details.
+
+## Validation
+GitHub Actions checks required files, JSON configuration, skill command definitions, and prompt modules on pushes and pull requests.
 
 ## Updates
-See [CHANGELOG.md](CHANGELOG.md) and [VERSION](VERSION).
+See [CHANGELOG.md](CHANGELOG.md) and [VERSION](VERSION). Releases are human-reviewed; the assistant must never rewrite its own instructions or publish changes without authorization.
