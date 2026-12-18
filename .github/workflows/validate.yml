@@ -11,18 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate required files
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate required files and configuration
         run: |
-          test -s README.md
-          test -s VERSION
-          test -s CHANGELOG.md
-          test -s skills/hunhax-code-assistant/SKILL.md
-          test -s prompts/code.md
-          test -s prompts/debug.md
-          test -s prompts/brainstorm.md
-          test -s prompts/solve.md
           python -m json.tool config/settings.json > /dev/null
-      - name: Validate skill frontmatter
-        run: |
-          grep -q '^name: hunhax-code-assistant$' skills/hunhax-code-assistant/SKILL.md
-          grep -q '^description:' skills/hunhax-code-assistant/SKILL.md
+          python scripts/validate_skill.py
