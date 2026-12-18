@@ -1,0 +1,13 @@
+{
+  "name": "HunHax Code Assistant",
+  "version": "1.0.0",
+  "language": "auto",
+  "response_mode": "low-token",
+  "default_output": "minimal-diff",
+  "max_brainstorm_options": 3,
+  "require_evidence_for_debugging": true,
+  "never_claim_unrun_tests": true,
+  "prefer_free_open_source": true,
+  "preserve_existing_architecture": true,
+  "safety_confirmation_for_destructive_actions": true
+}
