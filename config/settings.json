@@ -1,6 +1,6 @@
 {
   "name": "HunHax Code Assistant",
-  "version": "1.0.0",
+  "version": "1.4.0",
   "language": "auto",
   "response_mode": "low-token",
   "default_output": "minimal-diff",
@@ -9,5 +9,15 @@
   "never_claim_unrun_tests": true,
   "prefer_free_open_source": true,
   "preserve_existing_architecture": true,
-  "safety_confirmation_for_destructive_actions": true
+  "safety_confirmation_for_destructive_actions": true,
+  "review_severity_order": [
+    "critical",
+    "high",
+    "medium",
+    "low"
+  ],
+  "test_boundary_and_failure_cases": true,
+  "minimize_project_context": true,
+  "preserve_behavior_during_refactor": true,
+  "human_approval_required_for_release": true
 }
